@@ -9,6 +9,7 @@ My major ML/DS projects can be found in the following repositories:
 - [Predicting-Electric-Vehicle-Purchases](https://github.com/virtadity/Predicting-Electric-Vehicle-Purchases)
 - [LLMClassificationFinetuning](https://github.com/virtadity/LLMClassificationFinetunning)
 - [Banana](https://github.com/virtadity/Banana)
+- [Pear](https://github.com/virtadity/Pear)
 
 My major Java projects can be found in the following repositories:
 - [Manease](https://github.com/virtadity/Manease)
