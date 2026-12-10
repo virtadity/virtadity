@@ -10,6 +10,7 @@ My major ML/DS projects can be found in the following repositories:
 - [LLMClassificationFinetuning](https://github.com/virtadity/LLMClassificationFinetunning)
 - [Banana](https://github.com/virtadity/Banana)
 - [Pear](https://github.com/virtadity/Pear)
+- [Strawberry](https://github.com/virtadity/Strawberry)
 
 My major Java projects can be found in the following repositories:
 - [Manease](https://github.com/virtadity/Manease)
