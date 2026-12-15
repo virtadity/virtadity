@@ -12,6 +12,7 @@ My major ML/DS projects can be found in the following repositories:
 - [Pear](https://github.com/virtadity/Pear)
 - [Strawberry](https://github.com/virtadity/Strawberry)
 - [Honey](https://github.com/virtadity/Honey)
+- [Blueberry](https://github.com/virtadity/Blueberry)
 
 My major Java projects can be found in the following repositories:
 - [Manease](https://github.com/virtadity/Manease)
